@@ -1,0 +1,42 @@
+# ========================
+# Environment / Secrets
+# ========================
+.env
+backend/.env
+*.env
+
+# ========================
+# Go
+# ========================
+backend/bin/
+backend/vendor/
+*.exe
+*.test
+*.out
+
+# ========================
+# Node / Frontend
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ========================
+# Docker
+# ========================
+qdrant_data/
+
+# ========================
+# OS / IDE
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========================
+# Logs
+# ========================
+*.log
